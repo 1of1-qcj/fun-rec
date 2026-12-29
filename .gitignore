@@ -10,3 +10,9 @@ rec_train_set.sample.txt
 .env
 *.egg-info
 .venv/
+
+# MovieLens dataset
+/ml-1m/
+
+# Windows metadata
+*:Zone.Identifier
